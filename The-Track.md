@@ -70,6 +70,7 @@ Use GTFS data to vastly expand the default map options.
 * implement a map counter
 * delete a map
 * setting to turn off vehicles
+* hybrid station/waypoints - not all lines stop
 
 
 ***
