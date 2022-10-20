@@ -58,6 +58,7 @@ Use GTFS data to vastly expand the default map options.
 * inverted waypoint convert GA event
 * do not count waypoints as stations ✔️
 * handle map saved with no lines or stations ✔️
+* station name being reverted on first change
 * re-certify MD on facebook
   * need new privacy policy
 
@@ -67,6 +68,7 @@ Use GTFS data to vastly expand the default map options.
 * add cookie permissions
 * blink outline around focused line ✔️
 * implement a map counter
+* delete a map
 
 
 ***
