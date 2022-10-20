@@ -48,7 +48,7 @@ These full stack improvements will facilitate new features not currently possibl
   * remain as close to previous position as possible when line is updated
 * optimization - Aug to Oct 2022
   * refactor and update Map to a functional component
-  * layer setTimeout stuff
+  * remove layer setTimeout stuff
   * render as few layers as possible (group lines together, vehicles together, etc)
   * still waiting on a resolution to [this mapboxgl github issue](https://github.com/mapbox/mapbox-gl-js/issues/6155) to fully finish this for segments
   
