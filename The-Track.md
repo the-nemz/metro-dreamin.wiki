@@ -40,10 +40,28 @@ These full stack improvements will facilitate new features not currently possibl
 
 Use GTFS data to vastly expand the default map options.
 
+#### Requirements
+
 * query [Transitland](https://www.transit.land/) apis
   * transform the data into an MD-friendly format
   * handle the different timetables and variations of lines
 * update new map ui
+
+### Misc
+
+#### Bugs
+
+* check for infinite slope in waypoint offset calculation ✔️
+* inverted waypoint convert GA event
+* do not count waypoints as stations ✔️
+* handle map saved with no lines or stations ✔️
+* re-certify MD on facebook
+  * need new privacy policy
+
+#### Features
+
+* drag to reorder stations in line view
+* add cookie permissions
 
 ## Recently Completed
 
