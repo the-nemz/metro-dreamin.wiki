@@ -38,7 +38,7 @@ These full stack improvements will facilitate new features not currently possibl
 
 ## Recently Completed
 
-### Map
+### Map Improvements
 
 * interline segments - Aug 22
   * finally parallel lines appear along side of one another
@@ -52,7 +52,7 @@ These full stack improvements will facilitate new features not currently possibl
   * render as few layers as possible (group lines together, vehicles together, etc)
   * still waiting on a resolution to [this mapboxgl github issue](https://github.com/mapbox/mapbox-gl-js/issues/6155) to fully finish this for segments
   
-### Line
+### Line Features
 
 * line modes - Oct 22
   * choose between five modes from bus to high speed rail, defaulting to metro/subway
