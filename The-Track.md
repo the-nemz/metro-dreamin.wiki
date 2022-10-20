@@ -36,6 +36,15 @@ These full stack improvements will facilitate new features not currently possibl
 * resolve firestore query complexity limitations
   * may need to migrate the views to a relational database
 
+### GTFS Integration
+
+Use GTFS data to vastly expand the default map options.
+
+* query [Transitland](https://www.transit.land/) apis
+  * transform the data into an MD-friendly format
+  * handle the different timetables and variations of lines
+* update new map ui
+
 ## Recently Completed
 
 ### Map Improvements
