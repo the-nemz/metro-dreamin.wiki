@@ -27,7 +27,7 @@ These full stack improvements will facilitate new features not currently possibl
 * server side rendering
   * use Next.js
   * set meta information for different pages
-  * backed firebase auth?
+  * backend firebase auth?
 * generate image on map save
   * use as meta image for view
   * probably use a geojson to image package
@@ -35,3 +35,29 @@ These full stack improvements will facilitate new features not currently possibl
 * start incorporating typescript
 * resolve firestore query complexity limitations
   * may need to migrate the views to a relational database
+
+## Recently Completed
+
+### Map
+
+* interline segments - Aug 22
+  * finally parallel lines appear along side of one another
+  * calculating the offsets for these was a brain teaser. required some trig!
+* vehicles - Oct 22
+  * animated circles that slow down and stop and stations before accelerating away
+  * remain as close to previous position as possible when line is updated
+* optimization
+  * refactor and update Map to a functional component
+  * layer setTimeout stuff
+  * render as few layers as possible (group lines together, vehicles together, etc)
+  * still waiting on a resolution to [this mapboxgl github issue](https://github.com/mapbox/mapbox-gl-js/issues/6155) to fully finish this for segments
+  
+### Line
+
+* line modes - Oct 22
+  * choose between five modes from bus to high speed rail, defaulting to metro/subway
+  * impacts travel time and vehicle speed, pause, and acceleration
+* waypoints - Oct 22
+  * points where a line travels through but does not stop
+  * solves the issue of straight lines between stations
+  * do not show waypoint markers in viewonly
