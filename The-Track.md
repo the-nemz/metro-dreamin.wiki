@@ -66,6 +66,7 @@ Use GTFS data to vastly expand the default map options.
 * drag to reorder stations in line view
 * add cookie permissions
 * blink outline around focused line ✔️
+* implement a map counter
 
 
 ***
