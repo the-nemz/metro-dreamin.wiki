@@ -54,11 +54,6 @@ Use GTFS data to vastly expand the default map options.
 
 ### Bugs
 
-* check for infinite slope in waypoint offset calculation ✔️
-* inverted waypoint convert GA event ✔️
-* do not count waypoints as stations ✔️
-* handle map saved with no lines or stations ✔️
-* station name being reverted on first change ✔️
 * re-certify MD on facebook
   * need new privacy policy
 
@@ -66,7 +61,6 @@ Use GTFS data to vastly expand the default map options.
 
 * drag to reorder stations in line view
 * add cookie permissions
-* blink outline around focused line ✔️
 * implement a map counter
 * delete a map
 * setting to turn off vehicles
@@ -78,28 +72,44 @@ Use GTFS data to vastly expand the default map options.
 
 # Recently Completed
 
+## Misc
+
+### Bugs
+
+* handle map saved with no lines or stations - 2.3.1
+* check for infinite slope in waypoint offset calculation - 2.3.2
+* do not count waypoints as stations - 2.3.2
+* station name being reverted on first change - 2.3.3
+* inverted waypoint convert GA event - 2.3.3
+
+
+### Features
+
+* blink outline around focused line - 2.2.1
+
+
 ## Map Improvements
 
-### interline segments - Aug 22
+### interline segments - Aug 22 - 2.1
   * finally parallel lines appear along side of one another
   * calculating the offsets for these was a brain teaser. required some trig!
-### vehicles - Oct 22
-  * animated circles that slow down and stop and stations before accelerating away
-  * remain as close to previous position as possible when line is updated
-### optimization - Aug to Oct 2022
+### optimization - Aug to Oct 22 - 2.1
   * refactor and update Map to a functional component
   * remove layer setTimeout stuff
   * render as few layers as possible (group lines together, vehicles together, etc)
   * still waiting on a resolution to [this mapboxgl github issue](https://github.com/mapbox/mapbox-gl-js/issues/6155) to fully finish this for segments
+### vehicles - Oct 22 - 2.2
+  * animated circles that slow down and stop and stations before accelerating away
+  * remain as close to previous position as possible when line is updated
 
-  
+
 ## Line Features
 
-### line modes - Oct 22
+### line modes - Oct 22 - 2.2
   * choose between five modes from bus to high speed rail, defaulting to metro/subway
   * impacts travel time and vehicle speed, pause, and acceleration
 
-### waypoints - Oct 22
+### waypoints - Oct 22 - 2.2
   * points where a line travels through but does not stop
   * solves the issue of straight lines between stations
   * do not show waypoint markers in viewonly
