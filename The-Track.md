@@ -54,6 +54,7 @@ Use GTFS data to vastly expand the default map options.
 
 ### Bugs
 
+* small issue with vehicle movement of tennis racket-shaped lines
 * re-certify MD on facebook
   * need new privacy policy
 
