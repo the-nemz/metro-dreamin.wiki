@@ -65,7 +65,6 @@ Use GTFS data to vastly expand the default map options.
 * add cookie permissions
 * implement a map counter
 * delete a map
-* setting to turn off vehicles
 * hybrid station/waypoints - not all lines stop
 
 
@@ -88,6 +87,8 @@ Use GTFS data to vastly expand the default map options.
 ### Features
 
 * blink outline around focused line - 2.2.1
+* setting to turn off vehicles - 2.3.4
+* reserve station order of line - 2.3.5
 
 
 ## Map Improvements
