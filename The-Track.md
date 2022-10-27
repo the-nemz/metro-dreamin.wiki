@@ -74,6 +74,12 @@ Use GTFS data to vastly expand the default map options.
 * implement a map counter
 * delete a map
 * hybrid station/waypoints - not all lines stop
+  * add waypointOverrides to station data
+  * add waypoint indicator on station view line buttons
+* implement autosave
+  * every minute if there are unsaved changes
+  * prompt to turn on autosave
+  * add saved indicator
 
 
 ***
