@@ -37,6 +37,14 @@ These full stack improvements will facilitate new features not currently possibl
 * resolve firestore query complexity limitations
   * may need to migrate the views to a relational database
 
+### Performance
+
+* improve history/undo behavior
+  * limit history length to finite number of changes (easy)
+  * only store delta, not full system state (hard)
+* look into if JSON.parse(JSON.stringify(system)) is causing a bottleneck for large maps
+* use individual firebase components
+
 
 ## GTFS Integration
 
@@ -54,7 +62,8 @@ Use GTFS data to vastly expand the default map options.
 
 ### Bugs
 
-* small issue with vehicle movement of tennis racket-shaped lines
+* maps are getting too large for firestore to store in one document
+  * switch to storing all stations and lines as individual documents within collections under the view document
 * re-certify MD on facebook
   * need new privacy policy
 
@@ -82,6 +91,7 @@ Use GTFS data to vastly expand the default map options.
 * do not count waypoints as stations - 2.3.2
 * station name being reverted on first change - 2.3.3
 * inverted waypoint convert GA event - 2.3.3
+* small issue with vehicle movement of tennis racket-shaped lines - 2.3.5
 
 
 ### Features
