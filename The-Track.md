@@ -70,7 +70,6 @@ Use GTFS data to vastly expand the default map options.
 ### Features
 
 * drag to reorder stations in line view
-* reverse vehicle direction of circular line
 * add cookie permissions
 * implement a map counter
 * delete a map
