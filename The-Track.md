@@ -8,6 +8,9 @@ Dubbed the "3.0" release, this update will focus on new social features and ways
 
 ### Features
 
+* new design!
+  * take inspiration from youtube
+  * view page will look more like the video player page
 * branch a map
   * duplicate another user's map as the basis for a new map
   * display a lineage for map
