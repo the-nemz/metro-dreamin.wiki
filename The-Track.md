@@ -17,6 +17,7 @@ Dubbed the "3.0" release, this update will focus on new social features and ways
 * commenting on maps
   * support deleting comments
   * replace map urls with map title
+  * associate comment with geolocation?
 * user profiles
   * display maps made by user
 * smarter search and feature behavior
