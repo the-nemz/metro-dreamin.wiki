@@ -108,6 +108,7 @@ Use GTFS data to vastly expand the default map options.
 * blink outline around focused line - 2.2.1
 * setting to turn off vehicles - 2.3.4
 * reserve station order of line - 2.3.5
+* toggle visibility of waypoints - 2.3.7
 
 
 ## Map Improvements
