@@ -48,6 +48,7 @@ These full stack improvements will facilitate new features not currently possibl
   * only store delta, not full system state (hard)
 * look into if JSON.parse(JSON.stringify(system)) is causing a bottleneck for large maps
 * use individual firebase components
+* perhaps use onSnapshot and firestore as the source of truth for the system instead of a large object
 
 
 ## GTFS Integration
