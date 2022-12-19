@@ -8,7 +8,7 @@ Yeah, it's "The Track". Get it??
 
 ## 3.0
 
-See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0!).
+See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0).
 
 
 ## Misc
