@@ -81,6 +81,12 @@ Use GTFS data to vastly expand the default map options.
 * hybrid station/waypoints - not all lines stop
   * add waypointOverrides to station data
   * add waypoint indicator on station view line buttons
+* interchanges
+  * visually connect separate stations where an in-system transfer is possible but the coordinates are distinct
+  * render all interchange transfers on station view and in line view
+  * add a subview to Station focus to facilitate finding stations to link into an interchange
+    * this will behave similarly to the color change view of the Line focus
+  * render white line with black stroke connecting the stations on top of the interlineSegments layer
 * implement autosave
   * every minute if there are unsaved changes
   * prompt to turn on autosave
