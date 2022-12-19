@@ -1,96 +1,26 @@
 Wow! Someone is really perusing the repo! Come on in to the MetroDreamin' wiki. Here's some stuff that I'm working on.
 
+
+***
+
+
 # Initiatives
 
-## Social
+## 3.0
 
-Dubbed the "3.0" release, this update will focus on new social features and ways to interact with the site besides building maps.
-
-### Features
-
-* new design!
-  * take inspiration from youtube
-  * view page will look more like the video player page
-* branch a map
-  * duplicate another user's map as the basis for a new map
-  * display a lineage for map
-* commenting on maps
-  * support deleting comments
-  * replace map urls with map title
-  * associate comment with geolocation?
-* user profiles
-  * display maps made by user
-* smarter search and feature behavior
-
-
-## System
-
-These full stack improvements will facilitate new features not currently possible with a create-react-app front end and will keep the project modern and robust.
-
-### Improvements
-
-* server side rendering
-  * use Next.js
-  * set meta information for different pages
-  * backend firebase auth?
-* generate image on map save
-  * use as meta image for view
-  * probably use a geojson to image package
-  * store publicly in firebase filestore
-* start incorporating typescript
-* resolve firestore query complexity limitations
-  * may need to migrate the views to a relational database
-
-### Performance
-
-* improve history/undo behavior
-  * limit history length to finite number of changes (easy)
-  * only store delta, not full system state (hard)
-* look into if JSON.parse(JSON.stringify(system)) is causing a bottleneck for large maps
-* use individual firebase components
-* perhaps use onSnapshot and firestore as the source of truth for the system instead of a large object
-
-
-## GTFS Integration
-
-Use GTFS data to vastly expand the default map options.
-
-### Requirements
-
-* query [Transitland](https://www.transit.land/) apis
-  * transform the data into an MD-friendly format
-  * handle the different timetables and variations of lines
-* update new map ui
+See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0!).
 
 
 ## Misc
 
 ### Bugs
 
-* maps are getting too large for firestore to store in one document
-  * switch to storing all stations and lines as individual documents within collections under the view document
 * re-certify MD on facebook
   * need new privacy policy
 
 ### Features
 
-* drag to reorder stations in line view
 * add cookie permissions
-* implement a map counter
-* delete a map
-* hybrid station/waypoints - not all lines stop
-  * add waypointOverrides to station data
-  * add waypoint indicator on station view line buttons
-* interchanges
-  * visually connect separate stations where an in-system transfer is possible but the coordinates are distinct
-  * render all interchange transfers on station view and in line view
-  * add a subview to Station focus to facilitate finding stations to link into an interchange
-    * this will behave similarly to the color change view of the Line focus
-  * render white line with black stroke connecting the stations on top of the interlineSegments layer
-* implement autosave
-  * every minute if there are unsaved changes
-  * prompt to turn on autosave
-  * add saved indicator
 
 
 ***
