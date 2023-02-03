@@ -21,6 +21,10 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 ### Features
 
 * add cookie permissions
+* calculate travel time between two stations
+  * would literally require Dijkstra's algorithm lol
+* change line frequency
+  * perhaps a simple low, medium, and high per mode would suffice
 
 
 ***
