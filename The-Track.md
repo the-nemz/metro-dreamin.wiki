@@ -84,7 +84,7 @@ Dependent on:
 
 # Recently Completed
 
-## 3.0
+## 3.0 - Dec 22 to Feb 23 - 3.0.0
 
 See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0).
 
