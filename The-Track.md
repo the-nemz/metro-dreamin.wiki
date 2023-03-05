@@ -23,6 +23,45 @@ Add map layers to show info about an area. There will be radio buttons to show/h
 * POI layer
 
 
+## Scoring
+
+Re-imagine the "Density Score" and add a system-wide score.
+
+### Station Score
+
+Dependent on:
+* the to-be-built density layer which will be used to measure how built-up the area around the station is
+* a calculation of the POIs nearby
+  * must be able to prioritize the POIs by significance (i.e. a large university > a small primary school)
+* connections to lines (including walking connections)
+
+### Line Score
+
+Dependent on:
+* distance between stations
+  * both average distance and standard deviation
+  * different distances will be preferred based on the line mode
+* connections to other lines
+* uniqueness of the line?
+* score of stations on the line
+* waypoints?
+* elevation change per distance between stations/waypoints as negative
+
+### System Score
+
+Dependent on:
+* scores of stations
+* scores of lines
+* number of lines, stations, and waypoints
+  * should use diminishing returns (logarithmic) so more is not necessarily much better
+* population coverage
+  * use to-be-built density layer
+  * within half mile of metro stations, quarter mile from bus stations, etc
+  * factor in percent population coverage within bounding box
+    * account for systems that have just one vertical or horizontal line by having minimum width/height
+
+
+
 ## Misc
 
 ### Bugs
