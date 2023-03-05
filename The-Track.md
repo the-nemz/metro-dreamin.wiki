@@ -97,7 +97,7 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 * do not count waypoints as stations - 2.3.2
 * station name being reverted on first change - 2.3.3
 * inverted waypoint convert GA event - 2.3.3
-* small issue with vehicle movement of tennis racket-shaped lines - 2.3.5
+* small issue with vehicle movement of lasso-shaped lines - 2.3.5
 * ensure stations sandwiched by waypoints can still register as transfers - 2.3.6
 
 
