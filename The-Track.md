@@ -54,6 +54,7 @@ Dependent on:
 * scores of lines
 * number of lines, stations, and waypoints
   * should use diminishing returns (logarithmic) so more is not necessarily much better
+* percentage of system that is interlined
 * population coverage
   * use to-be-built density layer
   * within half mile of metro stations, quarter mile from bus stations, etc
