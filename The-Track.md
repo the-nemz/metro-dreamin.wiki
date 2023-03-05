@@ -8,7 +8,7 @@ Yeah, it's "The Track". Get it??
 
 ## Layers
 
-* add checkboxes to show/hide these additional layers
+Add map layers to show info about an area. There will be radio buttons to show/hide these additional layers.
 
 ### Density Layer
 
