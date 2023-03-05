@@ -6,9 +6,21 @@ Yeah, it's "The Track". Get it??
 
 # Initiatives
 
-## 3.0
+## Layers
 
-See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0).
+* add checkboxes to show/hide these additional layers
+
+### Density Layer
+
+* create a custom Mapbox layer to show population density/how built up an area is
+* will probably use analyzed satellite imagery
+* follow a pattern like [this blog post](https://blog.mapbox.com/3d-mapping-global-population-density-how-i-built-it-141785c91107)
+
+### Other Layers
+
+* topographic layer
+* satellite layer
+* POI layer
 
 
 ## Misc
@@ -31,6 +43,10 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 
 
 # Recently Completed
+
+## 3.0
+
+See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0).
 
 ## Misc
 
