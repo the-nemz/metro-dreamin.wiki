@@ -62,6 +62,10 @@ Dependent on:
     * account for systems that have just one vertical or horizontal line by having minimum width/height
 
 
+## Challenges
+
+After the scoring system is implemented, the door is opened to make Challenges. On a weekly/monthly/etc cadence, a new challenge will be advertised on the /explore page. A challenge will be to build a map for a particular city that obtains a high score. All maps submitted to the challenge will be private until the end of the challenge when they will be made public, and no further updates will be allowed. The owner of the highest scored map submitted will get a badge on their profile. Maps submitted to challenges will have an indication on the map preview - perhaps a checkered flag?
+
 
 ## Misc
 
