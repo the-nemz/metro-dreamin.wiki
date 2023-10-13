@@ -91,6 +91,10 @@ As the site grows and inter-user interactions increase, there is more of a need 
 
 Provided the authenticated server side API calls is completed, this should be possible by adding a new subcollection `users/[userId]/blockedUsers` where each document has an id that matches the blocked user's userId. We can then reference the existence of a signed in user's userId in order to block access via a [security rule](https://firebase.google.com/docs/firestore/security/rules-conditions#access_other_documents).
 
+### /view <-> /edit Redirects
+
+Add middleware to check if a request should be automatically 307 redirected between /view and /edit depending on a if a user is logged in and if that user owns said map.
+
 
 ## Misc
 
