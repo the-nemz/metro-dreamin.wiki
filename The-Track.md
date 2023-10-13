@@ -6,6 +6,16 @@ Yeah, it's "The Track". Get it??
 
 # Initiatives
 
+## Performance
+
+### Firestore Optimization
+
+Reduce Firestore costs by combining line and station documents into one map document.
+
+### Memoization
+
+Investigate ways to improve performance by not calculating things like transfers on each click. This should help with loading and editing large systems.
+
 ## Layers
 
 Add map layers to show info about an area. There will be radio buttons to show/hide these additional layers.
@@ -81,6 +91,7 @@ After the scoring system is implemented, the door is open to make Challenges. On
   * would literally require Dijkstra's algorithm lol
 * change line frequency
   * perhaps a simple low, medium, and high per mode would suffice
+* support more colors, particularly grayscale colors
 
 
 ***
