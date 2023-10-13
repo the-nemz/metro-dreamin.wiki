@@ -96,6 +96,18 @@ Provided the authenticated server side API calls is completed, this should be po
 Add middleware to check if a request should be automatically 307 redirected between /view and /edit depending on a if a user is logged in and if that user owns said map.
 
 
+# GTFS Integration
+
+Use GTFS data to vastly expand the default map options.
+
+## Requirements
+
+* query [Transitland](https://www.transit.land/) APIs
+  * transform the data into an MD-friendly format
+  * handle the different timetables and variations of lines
+* update new map ui
+
+
 ## Misc
 
 ### Bugs
