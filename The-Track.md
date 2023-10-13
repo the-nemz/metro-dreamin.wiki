@@ -77,6 +77,21 @@ Dependent on:
 After the scoring system is implemented, the door is open to make Challenges. On a weekly/monthly/etc cadence, a new challenge will be advertised on the /explore page. A challenge will be to build a map for a particular place that obtains a high score. All maps submitted to the challenge will be private until the end of the challenge when they will be made public, and no further updates will be allowed. The owner of the highest scored map submitted will get a badge on their profile. Maps submitted to challenges will have an indication on the map preview - perhaps a checkered flag? While editing, the map could be prevented from zooming out too far or panning to other areas to ensure the maps are of the intended place.
 
 
+## Authenticated Server Side API Calls
+
+Update server side API calls to account for the logged-in user's credentials. This would facilitate implementing features like blocking and /edit <-> /view redirects.
+
+We curerntly only account for user permissions once a page is loaded. So things like saving map changes, starring, commenting, etc. are, of course, authenticated. However the initial load of a map is performed on the server and uses priveledged credentials. This is generally fine, but having the user-authenticated API calls would provide flexibility for future initiatives.
+
+Try to follow a guide like [this one](https://colinhacks.com/essays/nextjs-firebase-authentication) to implement this.
+
+### Blocking Users
+
+As the site grows and inter-user interactions increase, there is more of a need to for a Block feature.
+
+Provided the authenticated server side API calls is completed, this should be possible by adding a new subcollection `users/[userId]/blockedUsers` where each document has an id that matches the blocked user's userId. We can then reference the existence of a signed in user's userId in order to block access via a [security rule](https://firebase.google.com/docs/firestore/security/rules-conditions#access_other_documents).
+
+
 ## Misc
 
 ### Bugs
