@@ -126,6 +126,7 @@ Use GTFS data to vastly expand the default map options.
 * toggle waypoint/station default as they are added
   * will also reduce number of requests to geocoding API
 * add client exception tracker
+* group lines by mode, toggle showing lines of a particular mode
 
 
 ***
