@@ -114,6 +114,8 @@ Use GTFS data to vastly expand the default map options.
 
 * re-certify MD on facebook
   * need new privacy policy
+* server-sitemap is timing out due to the number of maps now on MD
+  * update this to a server index sitemap with each sitemap having <5000 entries
 
 ### Features
 
