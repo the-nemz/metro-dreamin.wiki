@@ -116,6 +116,7 @@ Use GTFS data to vastly expand the default map options.
   * need new privacy policy
 * server-sitemap is timing out due to the number of maps now on MD
   * update this to a server index sitemap with each sitemap having <5000 entries
+* ensure system subcollections are deleted after a system is archived
 
 ### Features
 
