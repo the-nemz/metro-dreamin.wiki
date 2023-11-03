@@ -1,5 +1,3 @@
-# Changelog
-
 ## 3.0 - Dec 22 to Feb 23
 
 See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz/metro-dreamin/wiki/3.0).
