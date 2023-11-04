@@ -23,7 +23,7 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 
 * blink outline around focused line - 2.2.1
 * setting to turn off vehicles - 2.3.4
-* reserve station order of line - 2.3.5
+* reverse station order of line - 2.3.5
 * toggle visibility of waypoints - 2.3.7
 * update MapboxGL attribution - 3.0.5
 * add email link to footer and README - 3.0.6
