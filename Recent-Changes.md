@@ -23,6 +23,7 @@
 * toggle visibility of waypoints - 2.3.7
 * update MapboxGL attribution - 3.0.5
 * add email link to footer and README - 3.0.6
+* set initial system structure to enable upcoming DB changes - 3.0.7
 
 
 ## 3.0 - Dec 22 to Feb 23
