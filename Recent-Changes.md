@@ -13,6 +13,10 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 * inverted waypoint convert GA event - 2.3.3
 * small issue with vehicle movement of lasso-shaped lines - 2.3.5
 * ensure stations sandwiched by waypoints can still register as transfers - 2.3.6
+* various things related to the bug 3.0 deployment - 3.0.1
+* relax email requirements - 3.0.2
+* update public MapboxGL token - 3.0.3
+* fix issue with invalid station IDs being included - 3.0.4
 
 
 ### Features
@@ -21,6 +25,8 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 * setting to turn off vehicles - 2.3.4
 * reserve station order of line - 2.3.5
 * toggle visibility of waypoints - 2.3.7
+* update MapboxGL attribution - 3.0.5
+* add email link to footer and README - 3.0.6
 
 
 ## Map Improvements
@@ -28,11 +34,13 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 ### interline segments - Aug 22 - 2.1
   * finally parallel lines appear along side of one another
   * calculating the offsets for these was a brain teaser. required some trig!
+
 ### optimization - Aug to Oct 22 - 2.1
   * refactor and update Map to a functional component
   * remove layer setTimeout stuff
   * render as few layers as possible (group lines together, vehicles together, etc)
   * still waiting on a resolution to [this mapboxgl github issue](https://github.com/mapbox/mapbox-gl-js/issues/6155) to fully finish this for segments
+
 ### vehicles - Oct 22 - 2.2
   * animated circles that slow down and stop and stations before accelerating away
   * remain as close to previous position as possible when line is updated
