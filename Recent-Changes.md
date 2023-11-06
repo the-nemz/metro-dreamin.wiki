@@ -24,6 +24,9 @@
 * update MapboxGL attribution - 3.0.5
 * add email link to footer and README - 3.0.6
 * set initial system structure to enable upcoming DB changes - 3.0.7
+* toggle adding waypoints and stations to reduce geocoding queries - 3.0.8
+* only load ten most recent notifications (or all new ones) - 3.0.8
+* only load ten most recent comments with button to load all - 3.0.8
 
 
 ## 3.0 - Dec 22 to Feb 23
