@@ -15,8 +15,8 @@ Yeah, it's "The Track". Get it??
   * combine them into one document instead
   * if that document is larger than Firestore supports, split it into partitions
   * remove station density info from large maps
-* Only load unread/recent notifications
-* Only load ten most recent comments by default with button to view all
+* Only load unread/recent notifications ✅
+* Only load ten most recent comments by default with button to view all ✅
 
 ### Memoization
 
@@ -132,8 +132,8 @@ Use GTFS data to vastly expand the default map options.
 * change line frequency
   * perhaps a simple low, medium, and high per mode would suffice
 * support more colors, particularly grayscale colors
-* toggle waypoint/station default as they are added
-  * will also reduce number of requests to geocoding API
+* toggle waypoint/station default as they are added ✅
+  * will also reduce number of requests to geocoding API ✅
 * add client exception tracker
 * group lines by mode, toggle showing lines of a particular mode
 * use angle created when adding a station to a line as a factor in determining what position in which it should be slotted
