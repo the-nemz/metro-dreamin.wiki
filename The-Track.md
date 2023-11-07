@@ -18,6 +18,7 @@ Yeah, it's "The Track". Get it??
   * write script to migrate existing systems ✅
 * Only load unread/recent notifications ✅
 * Only load ten most recent comments by default with button to view all ✅
+* Paginate systems on user profiles
 
 ### Memoization
 
