@@ -10,11 +10,12 @@ Yeah, it's "The Track". Get it??
 
 ### Firestore Optimization
 
-* Reduce Firestore costs by combining line and station documents into one (or a few) map document(s).
-  * no longer store individual documents for each station/line/interchange
-  * combine them into one document instead
-  * if that document is larger than Firestore supports, split it into partitions
-  * remove station density info from large maps
+* Reduce Firestore costs by combining line and station documents into one (or a few) map document(s). ✅
+  * no longer store individual documents for each station/line/interchange ✅
+  * combine them into one document instead ✅
+  * if that document is larger than Firestore supports, split it into partitions ✅
+  * remove station density info from large maps ✅
+  * write script to migrate existing systems ✅
 * Only load unread/recent notifications ✅
 * Only load ten most recent comments by default with button to view all ✅
 
