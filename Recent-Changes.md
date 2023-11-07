@@ -25,8 +25,20 @@
 * add email link to footer and README - 3.0.6
 * set initial system structure to enable upcoming DB changes - 3.0.7
 * toggle adding waypoints and stations to reduce geocoding queries - 3.0.8
-* only load ten most recent notifications (or all new ones) - 3.0.8
-* only load ten most recent comments with button to load all - 3.0.8
+
+
+## Performance
+
+### Firestore Optimization
+
+* Only load unread/recent notifications - Nov 23 - 3.0.8
+* Only load ten most recent comments by default with button to view all - Nov 23 - 3.0.8
+* Reduce Firestore costs by combining line and station documents into one (or a few) map document(s). - Nov 23 - 3.1
+  * no longer store individual documents for each station/line/interchange
+  * combine them into one document instead
+  * if that document is larger than Firestore supports, split it into partitions
+  * remove station density info from large maps
+  * write script to migrate existing systems
 
 
 ## 3.0 - Dec 22 to Feb 23
