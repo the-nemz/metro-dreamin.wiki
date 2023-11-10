@@ -93,6 +93,8 @@ We curerntly only account for user permissions once a page is loaded. So things 
 
 Try to follow a guide like [this one](https://colinhacks.com/essays/nextjs-firebase-authentication) to implement this.
 
+Update: Potentially could use [this next-firebase-auth package](https://www.npmjs.com/package/next-firebase-auth) to do this!
+
 ### Blocking Users
 
 As the site grows and inter-user interactions increase, there is more of a need to for a Block feature.
