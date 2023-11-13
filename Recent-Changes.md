@@ -13,7 +13,7 @@
 * relax email requirements - 3.0.2
 * update public MapboxGL token - 3.0.3
 * fix issue with invalid station IDs being included - 3.0.4
-* split up server sitemap into sub-index sitemap to ensure that non of the queries for them time out - 3.1.1
+* split up server sitemap into sub-index server sitemaps to ensure that non of the queries for them time out - 3.1.1
 
 
 ### Features
