@@ -135,8 +135,6 @@ Use GTFS data to vastly expand the default map options.
 * change line frequency
   * perhaps a simple low, medium, and high per mode would suffice
 * support more colors, particularly grayscale colors
-* toggle waypoint/station default as they are added ✅
-  * will also reduce number of requests to geocoding API ✅
 * add client exception tracker
 * group lines by mode, toggle showing lines of a particular mode
 * use angle created when adding a station to a line as a factor in determining what position in which it should be slotted
