@@ -14,6 +14,7 @@
 * update public MapboxGL token - 3.0.3
 * fix issue with invalid station IDs being included - 3.0.4
 * split up server sitemap into sub-index server sitemaps to ensure that non of the queries for them time out - 3.1.1
+* miscellaneous fixes - 3.1.2
 
 
 ### Features
@@ -70,7 +71,7 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
   * choose between five modes from bus to high speed rail, defaulting to metro/subway
   * impacts travel time and vehicle speed, pause, and acceleration
 
-### waypoints - Oct 22 - 2.2
+### Waypoints - Oct 22 - 2.2
   * points where a line travels through but does not stop
   * solves the issue of straight lines between stations
   * do not show waypoint markers in viewonly
