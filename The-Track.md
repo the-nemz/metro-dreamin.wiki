@@ -125,7 +125,7 @@ Use GTFS data to vastly expand the default map options.
 * re-certify MD on facebook
   * need new privacy policy
 * ensure system subcollections are deleted after a system is archived
-* isue with some lines that cross over antimeridian line (longitudes being set to >180 or <-180)
+* issue with some lines that cross over antimeridian line (longitudes being set to >180 or <-180)
 
 ### Features
 
