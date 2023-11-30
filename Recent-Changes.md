@@ -27,6 +27,7 @@
 * add email link to footer and README - 3.0.6
 * set initial system structure to enable upcoming DB changes - 3.0.7
 * toggle adding waypoints and stations to reduce geocoding queries - 3.0.8
+* only notify owner of the five most recent comments to reduce notification overload - 3.1.3
 
 
 ## Performance
