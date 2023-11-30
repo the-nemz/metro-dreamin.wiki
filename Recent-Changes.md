@@ -9,11 +9,11 @@
 * inverted waypoint convert GA event - 2.3.3
 * small issue with vehicle movement of lasso-shaped lines - 2.3.5
 * ensure stations sandwiched by waypoints can still register as transfers - 2.3.6
-* various things related to the bug 3.0 deployment - 3.0.1
+* various things related to the big 3.0 deployment - 3.0.1
 * relax email requirements - 3.0.2
 * update public MapboxGL token - 3.0.3
 * fix issue with invalid station IDs being included - 3.0.4
-* split up server sitemap into sub-index server sitemaps to ensure that non of the queries for them time out - 3.1.1
+* split up server sitemap into sub-index server sitemaps to ensure that none of the queries for them time out - 3.1.1
 * miscellaneous fixes - 3.1.2
 
 
