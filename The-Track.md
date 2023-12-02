@@ -122,3 +122,4 @@ Use GTFS data to vastly expand the default map options.
 * use angle created when adding a station to a line as a factor in determining what position in which it should be slotted
 * support password reset email
 * paginate systems on user profiles
+* add ability to lock comments on a map
