@@ -30,6 +30,7 @@
 * only notify owner of the five most recent comments to reduce notification overload - 3.1.3
 * add ability to lock comments on a map - 3.2.1
 * when full map is too large to generate preview, use 3:2 rectangular zoom instead of circle - 3.2.2
+* support more colors by including a hex/rgb input - 3.2.4
 
 
 ## Performance
