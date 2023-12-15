@@ -15,6 +15,7 @@
 * fix issue with invalid station IDs being included - 3.0.4
 * split up server sitemap into sub-index server sitemaps to ensure that none of the queries for them time out - 3.1.1
 * miscellaneous fixes - 3.1.2
+* bug in initial render of line buttons for systems with one line - 3.2.5
 
 
 ### Features
