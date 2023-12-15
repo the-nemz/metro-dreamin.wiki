@@ -25,7 +25,7 @@ Add map layers to show info about an area. There will be radio buttons to show/h
 
 ## Scoring
 
-Re-imagine the "Density Score" and add a system-wide score.
+Re-imagine the "Density Score" and add a system-wide score, as well as a social score.
 
 ### Station Score
 
@@ -60,6 +60,14 @@ Dependent on:
   * within half mile of metro stations, quarter mile from bus stations, etc
   * factor in percent population coverage within bounding box
     * account for systems that have just one vertical or horizontal line by having minimum width/height
+
+### Social Score
+
+Dependent on:
+* number of stars (x 2)
+* number of comments (fibonacci x 2)
+* number of other users who directly branched (x 3)
+* number of other users who indirectly branched (x 1)
 
 
 ## Challenges
