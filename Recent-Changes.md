@@ -32,6 +32,8 @@
 * add ability to lock comments on a map - 3.2.1
 * when full map is too large to generate preview, use 3:2 rectangular zoom instead of circle - 3.2.2
 * support more colors by including a hex/rgb input - 3.2.4
+* add ability to block users - 3.3.0
+* add a MetroDreamin' code of conduct - 3.3.1
 
 
 ## Performance
