@@ -34,6 +34,7 @@
 * support more colors by including a hex/rgb input - 3.2.4
 * add ability to block users - 3.3.0
 * add a MetroDreamin' code of conduct - 3.3.1
+* improve functionality of tooltips - 3.3.2
 
 
 ## Performance
