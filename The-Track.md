@@ -130,3 +130,4 @@ Use GTFS data to vastly expand the default map options.
 * support password reset email
 * paginate systems on user profiles
 * import stations from CSV
+* add CDN for preview images
