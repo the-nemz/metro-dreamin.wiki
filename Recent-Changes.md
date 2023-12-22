@@ -35,6 +35,7 @@
 * add ability to block users - 3.3.0
 * add a MetroDreamin' code of conduct - 3.3.1
 * improve functionality of tooltips - 3.3.2
+* security updates - 3.4.0
 
 
 ## Performance
