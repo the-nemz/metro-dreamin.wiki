@@ -37,6 +37,7 @@
 * improve functionality of tooltips - 3.3.2
 * PII security updates - 3.4.0, 3.4.1
 * add password reset email functionality - 3.4.2
+* user deletion functionality - 3.4.3
 
 
 ## Performance
