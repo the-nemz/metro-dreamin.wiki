@@ -10,7 +10,7 @@ Yeah, it's "The Track". Get it??
 
 Add map layers to show info about an area. There will be radio buttons to show/hide these additional layers.
 
-### Density Layer
+### Population Density Layer
 
 * create a custom Mapbox layer to show population density/how built up an area is
 * will probably use analyzed satellite imagery
@@ -21,6 +21,7 @@ Add map layers to show info about an area. There will be radio buttons to show/h
 * topographic layer
 * satellite layer
 * POI layer
+* railway layer
 
 
 ## Scoring
