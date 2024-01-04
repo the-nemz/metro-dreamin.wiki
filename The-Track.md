@@ -72,6 +72,9 @@ Sum of:
 * number of direct descendants (x 2)
 * number of indirect descendants (x 1)
 
+Trending:
+* same as above, but only counting actions in the past 24 hours
+
 
 ## Challenges
 
