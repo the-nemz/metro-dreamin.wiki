@@ -64,11 +64,13 @@ Dependent on:
 
 ### Social Score
 
-Dependent on:
-* number of stars (x 2)
-* number of comments (fibonacci x 2)
-* number of other users who directly branched (x 3)
-* number of other users who indirectly branched (x 1)
+Sum of:
+* number of stars (x 5)
+* number of comments (fibonacci)
+* number of other users who directly branched (x 5)
+* number of other users who indirectly branched (x 3)
+* number of direct descendants (x 2)
+* number of indirect descendants (x 1)
 
 
 ## Challenges
