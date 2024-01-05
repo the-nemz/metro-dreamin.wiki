@@ -53,13 +53,14 @@
   * remove station density info from large maps
   * write script to migrate existing systems
 
-### Memoization - Nov 23 - 3.2.0
-* Dynamically precalulcate where transfers between lines are and what lines each station is on
+### Map Responsiveness - Nov 23 - 3.2.0, 3.5.1
+* Dynamically precalulcate where transfers between lines are and what lines each station is on - 3.2.0
   * Use this memoized object to dramatically reduce calculations made in the render loop
   * Also use it to significantly improve performance of interline segment calculation
   * This improved edit performance of very large maps by over 90%! And load time of maps by 60%!
-* Hide station pins until you reach a map level-specific zoom value, then render the pins
+* Hide station pins until you reach a map level-specific zoom value, then render the pins - 3.2.0
   * Having so many elements in the DOM on initial load impacted render time of the rest of the app
+* Load stations as a layer instead of pins to dramatically improve snappiness on maps with 2k+ stations/waypoints - 3.5.1
 
 
 ## 3.0 - Dec 22 to Feb 23
