@@ -136,3 +136,4 @@ Use GTFS data to vastly expand the default map options.
 * paginate systems on user profiles
 * import stations from CSV
 * add CDN for preview images
+* autosave
