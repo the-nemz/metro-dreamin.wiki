@@ -40,6 +40,7 @@
 * add password reset email functionality - 3.4.2
 * user deletion functionality - 3.4.3
 * revenue generation - 3.6.0
+* update fullscreen ui - 3.6.1
 
 
 ## Performance
