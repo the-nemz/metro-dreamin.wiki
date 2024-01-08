@@ -39,6 +39,7 @@
 * PII security updates - 3.4.0, 3.4.1
 * add password reset email functionality - 3.4.2
 * user deletion functionality - 3.4.3
+* revenue generation - 3.6.0
 
 
 ## Performance
@@ -70,6 +71,11 @@ See all the juicy goodness in the 3.0 release [here](https://github.com/the-nemz
 
 
 ## Map Improvements
+
+### layers - Jan 24 - 3.6
+  * satellite layer
+  * topographic layer
+  * railways layer
 
 ### interline segments - Aug 22 - 2.1
   * finally parallel lines appear along side of one another
