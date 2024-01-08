@@ -18,10 +18,10 @@ Add map layers to show info about an area. There will be radio buttons to show/h
 
 ### Other Layers
 
-* topographic layer
-* satellite layer
-* POI layer
-* railway layer
+* topographic layer ✅
+* satellite layer ✅
+* POI layer ✅
+* railways layer ✅
 
 
 ## Scoring
