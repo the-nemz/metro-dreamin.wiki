@@ -41,6 +41,7 @@
 * user deletion functionality - 3.4.3
 * revenue generation - 3.6.0
 * update fullscreen ui - 3.6.1
+* use overpass api for reverse geocoding - 3.6.2
 
 
 ## Performance
