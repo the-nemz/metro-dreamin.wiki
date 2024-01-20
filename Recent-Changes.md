@@ -42,6 +42,7 @@
 * revenue generation - 3.6.0
 * update fullscreen ui - 3.6.1
 * use overpass api for reverse geocoding - 3.6.2
+* add schema markup to maps - 3.6.3
 
 
 ## Performance
