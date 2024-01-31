@@ -44,6 +44,7 @@
 * update fullscreen ui - 3.6.1
 * use overpass api for reverse geocoding - 3.6.2
 * add schema markup to maps - 3.6.3
+* group lines by modes and custom line groups, toggle showing lines of a particular mode - 3.7.0
 
 
 ## Performance
