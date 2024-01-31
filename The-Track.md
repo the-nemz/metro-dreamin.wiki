@@ -122,6 +122,7 @@ Use GTFS data to vastly expand the default map options.
   * need new privacy policy
 * ensure system subcollections are deleted after a system is archived
 * issue with some lines that cross over antimeridian line (longitudes being set to >180 or <-180)
+* minor visual issue when adding a line to a hidden group and then closing the focus
 
 ### Features
 
@@ -132,6 +133,7 @@ Use GTFS data to vastly expand the default map options.
   * perhaps a simple low, medium, and high per mode would suffice
 * add client exception tracker
 * group lines by mode, toggle showing lines of a particular mode
+  * add custom groups as well
 * use angle created when adding a station to a line as a factor in determining what position in which it should be slotted
 * paginate systems on user profiles
 * import stations from CSV
