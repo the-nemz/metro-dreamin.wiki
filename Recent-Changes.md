@@ -19,6 +19,7 @@
 * small styling updates - 3.5.2
 * use square logo for homepage og:image - 3.6.5
 * ensure consistent ordering of lines in Station view - 3.7.1
+* fix bug with station deletion followed by line deletion - 3.7.2
 
 
 ### Features
