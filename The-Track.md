@@ -138,3 +138,4 @@ Use GTFS data to vastly expand the default map options.
 * add CDN for preview images
 * autosave
 * search within system (stations/lines)
+* use web worker for interline segment calculation
