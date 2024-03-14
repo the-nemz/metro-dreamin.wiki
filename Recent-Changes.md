@@ -20,6 +20,7 @@
 * use square logo for homepage og:image - 3.6.5
 * ensure consistent ordering of lines in Station view - 3.7.1
 * fix bug with station deletion followed by line deletion - 3.7.2
+* load data for extremely large maps client side to prevent 413 errors in lambda functions - 3.7.4
 
 
 ### Features
