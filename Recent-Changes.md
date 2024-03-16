@@ -51,6 +51,7 @@
 * use angle created when adding a station to a line as a factor in determining what position it should be slotted into - 3.7.3
 * improve comment pagination - 3.7.5
 * use web worker for transfer calculation - 3.7.6
+* add Ko-fi promo - 3.7.7
 
 
 ## Performance
