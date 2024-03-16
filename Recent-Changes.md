@@ -50,6 +50,7 @@
 * group lines by modes and custom line groups, toggle showing lines of a particular mode - 3.7.0
 * use angle created when adding a station to a line as a factor in determining what position it should be slotted into - 3.7.3
 * improve comment pagination - 3.7.5
+* use web worker for transfer calculation - 3.7.6
 
 
 ## Performance
