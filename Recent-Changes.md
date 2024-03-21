@@ -52,6 +52,7 @@
 * improve comment pagination - 3.7.5
 * use web worker for transfer calculation - 3.7.6
 * add Ko-fi promo - 3.7.7
+* add debounced update time to system doc - 3.8.1
 
 
 ## Performance
@@ -60,13 +61,13 @@
 
 * Only load unread/recent notifications - Nov 23 - 3.0.8
 * Only load ten most recent comments by default with button to view all - Nov 23 - 3.0.8
-* Reduce Firestore costs by combining line and station documents into one (or a few) map document(s). - Nov 23 - 3.1
+* Reduce Firestore costs by combining line and station documents into one (or a few) map document(s). - Nov 23 - 3.1.0
   * no longer store individual documents for each station/line/interchange
   * combine them into one document instead
   * if that document is larger than Firestore supports, split it into partitions
   * remove station density info from large maps
   * write script to migrate existing systems
-* Implement local cache for high-intensity queries
+* Implement local cache for high-intensity queries - March 23 - 3.8.0
   * related and nearby maps sections with first check local cache and the count of matching documents on the server
   * if there are fewer than half the matches locally, get the lot from the server and refresh the local cache
   * clear local cache after one day to ensure it stays pretty fresh
