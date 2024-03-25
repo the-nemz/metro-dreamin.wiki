@@ -54,6 +54,7 @@
 * use web worker for transfer calculation - 3.7.6
 * add Ko-fi promo - 3.7.7
 * add debounced update time to system doc - 3.8.1
+* local cache performance improvements - 3.8.3
 
 
 ## Performance
