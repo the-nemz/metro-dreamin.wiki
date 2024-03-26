@@ -21,7 +21,9 @@
 * ensure consistent ordering of lines in Station view - 3.7.1
 * fix bug with station deletion followed by line deletion - 3.7.2
 * load data for extremely large maps client side to prevent 413 errors in lambda functions - 3.7.4
-* do not clear cache if there are recent unsaved edits on a map - 3.8.2
+* ~do not clear cache if there are recent unsaved edits on a map - 3.8.2~
+* ~local cache performance improvements - 3.8.3~
+* change cache behavior to use custom local storage cache of system snippets - 3.8.4
 
 
 ### Features
@@ -54,7 +56,6 @@
 * use web worker for transfer calculation - 3.7.6
 * add Ko-fi promo - 3.7.7
 * add debounced update time to system doc - 3.8.1
-* local cache performance improvements - 3.8.3
 
 
 ## Performance
@@ -71,7 +72,6 @@
   * write script to migrate existing systems
 * Implement local cache for high-intensity queries - March 23 - 3.8.0
   * related and nearby maps sections with first check local cache and the count of matching documents on the server
-  * if there are fewer than half the matches locally, get the lot from the server and refresh the local cache
   * clear local cache after one day to ensure it stays pretty fresh
 
 ### Map Responsiveness - Nov 23 to Jan 24 - 3.2.0, 3.5.1
