@@ -119,15 +119,12 @@ Use GTFS data to vastly expand the default map options.
 ### Bugs
 
 * re-certify MD on facebook
-  * need new privacy policy
 * ensure system subcollections are deleted after a system is archived
 * issue with some lines that cross over antimeridian line (longitudes being set to >180 or <-180)
 * minor visual issue when adding a line to a hidden group and then closing the focus
-* hide interchanges when stations are hidden
 
 ### Features
 
-* add cookie permissions
 * calculate travel time between two stations
   * would literally require Dijkstra's algorithm lol
 * change line frequency
