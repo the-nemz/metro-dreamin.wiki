@@ -56,6 +56,8 @@
 * use web worker for transfer calculation - 3.7.6
 * add Ko-fi promo - 3.7.7
 * add debounced update time to system doc - 3.8.1
+* add additional statistics like length and station count to line view - 3.8.5
+* add new modes including gondola, ferry, light rail, airliner, and split BRT and tram - 3.8.6
 
 
 ## Performance
