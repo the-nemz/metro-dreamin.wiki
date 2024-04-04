@@ -58,6 +58,7 @@
 * add debounced update time to system doc - 3.8.1
 * add additional statistics like length and station count to line view - 3.8.5
 * add new modes including gondola, ferry, light rail, airliner, and split BRT and tram - 3.8.6
+* supprt IP banning from vieweing other users' maps - 3.8.7
 
 
 ## Performance
