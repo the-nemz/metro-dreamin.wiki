@@ -135,7 +135,3 @@ Use GTFS data to vastly expand the default map options.
 * add CDN for preview images
 * autosave
 * search within system (stations/lines)
-* add station grades
-  * ability to set the grade of a station/waypoint (below, at, above)
-  * would show on the left hand side of the station name in the line view, akin to [this schematic](https://en.wikipedia.org/wiki/Template:Railway_line_legend)
-  * add button to change grade in both station and line views. button will open modal allowing choice (like interchanges)
