@@ -59,7 +59,9 @@
 * add additional statistics like length and station count to line view - 3.8.5
 * add new modes including gondola, ferry, light rail, airliner, and split BRT and tram - 3.8.6
 * support IP banning from vieweing other users' maps - 3.8.7
-
+* add station grades - 3.8.8
+  * able to set the grade of a station/waypoint (below, at, above)
+  * able to change grade in both station and line views. button opens modal allowing selection
 
 ## Performance
 
