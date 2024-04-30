@@ -62,6 +62,7 @@
 * add station grades - 3.8.8
   * able to set the grade of a station/waypoint (below, at, above)
   * able to change grade in both station and line views. button opens modal allowing selection
+* update email addresses - 3.8.10
 
 ## Performance
 
