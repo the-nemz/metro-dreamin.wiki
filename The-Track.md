@@ -122,6 +122,8 @@ Use GTFS data to vastly expand the default map options.
 * ensure system subcollections are deleted after a system is archived
 * issue with some lines that cross over antimeridian line (longitudes being set to >180 or <-180)
 * minor visual issue when adding a line to a hidden group and then closing the focus
+* not all interline segments appear in some circumstances
+* do not fit map to station when switching map style
 
 ### Features
 
