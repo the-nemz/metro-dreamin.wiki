@@ -116,11 +116,16 @@ Use GTFS data to vastly expand the default map options.
 
 # Hard Mode ($?)
 
-### Features
+### Dimensions
 * elevation change
+* land use
+  * for cost of structures like airports requiring land cleared
+  * for regions/neighborhoods which impact the economic engine
+* turning radius
+* revenue/operating cost
 
 
-## Misc
+# Misc
 
 ### Bugs
 
