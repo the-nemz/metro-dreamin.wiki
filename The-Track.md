@@ -114,6 +114,12 @@ Use GTFS data to vastly expand the default map options.
 * update new map ui
 
 
+# Hard Mode ($?)
+
+### Features
+* elevation change
+
+
 ## Misc
 
 ### Bugs
