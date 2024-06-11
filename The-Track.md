@@ -123,7 +123,7 @@ Use GTFS data to vastly expand the default map options.
 * turning radius
 * revenue/operating cost
 
-## Impact
+### Impact
 * score increase for each line that satisfies elevation change and turning radius parameters
 * score increase for balancing operation costs and revenue
 
