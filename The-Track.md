@@ -102,19 +102,18 @@ Provided the authenticated server side API calls is completed, this should be po
 Add middleware to check if a request should be automatically 307 redirected between /view and /edit depending on a if a user is logged in and if that user owns said map.
 
 
-# GTFS Integration
+## GTFS Integration
 
 Use GTFS data to vastly expand the default map options.
 
-## Requirements
-
+### Requirements
 * query [Transitland](https://www.transit.land/) APIs
   * transform the data into an MD-friendly format
   * handle the different timetables and variations of lines
 * update new map ui
 
 
-# Hard Mode ($?)
+## Hard Mode ($?)
 
 ### Dimensions
 * elevation change
@@ -123,6 +122,10 @@ Use GTFS data to vastly expand the default map options.
   * for regions/neighborhoods which impact the economic engine
 * turning radius
 * revenue/operating cost
+
+## Impact
+* score increase for each line that satisfies elevation change and turning radius parameters
+* score increase for balancing operation costs and revenue
 
 
 # Misc
