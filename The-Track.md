@@ -155,6 +155,7 @@ Use GTFS data to vastly expand the default map options.
   * on station/waypoint view there would be a button for "add curvature"
   * this would open a modal similar to the interchange modal
   * it would show a list of all adjacent stations/waypoints to the current station, excluding when one of the pair is at the end of the line
+    * for waypoints, it could show "Southwestern waypoint" for example
   * when selected, it would calculate intermediary waypoints using a Bezier curve
   * the anchor points would be calculated by finding the distance between the target stations, and then finding the point one third of that distance along the bearing coming into the start station and negative one third of that distance out of the end station
   * it would add 5-20 waypoints depending on the radius of the curve
