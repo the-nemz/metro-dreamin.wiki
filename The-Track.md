@@ -113,18 +113,24 @@ Use GTFS data to vastly expand the default map options.
 * update new map ui
 
 
-## Hard Mode ($?)
+## Advanced Mode ($?)
+
+### Validations
+* elevation change
+* turning radius
+* other mode-specific validations
+  * continuous water connection for ferries
+  * sufficiently large flat area for airports
+  * limited length of water crossings for land-based modes
 
 ### Dimensions
-* elevation change
 * land use
   * for cost of structures like airports requiring land cleared
   * for regions/neighborhoods which impact the economic engine
-* turning radius
 * revenue/operating cost
 
 ### Impact
-* score increase for each line that satisfies elevation change and turning radius parameters
+* score increase for each line that satisfies validations
 * score increase for balancing operation costs and revenue
 
 
