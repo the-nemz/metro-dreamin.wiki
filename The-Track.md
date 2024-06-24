@@ -144,6 +144,7 @@ Use GTFS data to vastly expand the default map options.
 * minor visual issue when adding a line to a hidden group and then closing the focus
 * not all interline segments appear in some circumstances
 * do not fit map to station when switching map style
+* lines in hidden groups should not be shown in shortcut
 
 ### Features
 
