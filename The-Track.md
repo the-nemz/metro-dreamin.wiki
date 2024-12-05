@@ -113,7 +113,7 @@ Use GTFS data to vastly expand the default map options.
 * update new map ui
 
 
-## Advanced Mode ($?)
+## Enthusiast Mode ($?)
 
 ### Validations
 * elevation change
@@ -132,6 +132,12 @@ Use GTFS data to vastly expand the default map options.
 ### Impact
 * score increase for each line that satisfies validations
 * score increase for balancing operation costs and revenue
+
+### Features
+* auto curve tool
+* station entrances
+* GTFS?
+* 
 
 
 # Misc
@@ -158,6 +164,7 @@ Use GTFS data to vastly expand the default map options.
 * add CDN for preview images
 * autosave
 * search within system (stations/lines)
+* draw box to select multiple stations/waypoints
 * curvature tool
   * on station/waypoint view there would be a button for "add curvature"
   * this would open a modal similar to the interchange modal
