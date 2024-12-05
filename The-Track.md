@@ -133,11 +133,12 @@ Use GTFS data to vastly expand the default map options.
 * score increase for each line that satisfies validations
 * score increase for balancing operation costs and revenue
 
-### Features
+### Misc Features
 * auto curve tool
 * station entrances
 * GTFS?
-* 
+* three map promotions
+* import/export
 
 
 # Misc
