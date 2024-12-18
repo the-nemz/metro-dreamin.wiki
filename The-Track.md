@@ -139,6 +139,8 @@ Use GTFS data to vastly expand the default map options.
 * GTFS?
 * three map promotions
 * import/export
+* station entrances
+* line platforms
 
 
 # Misc
@@ -166,6 +168,7 @@ Use GTFS data to vastly expand the default map options.
 * autosave
 * search within system (stations/lines)
 * draw box to select multiple stations/waypoints
+* add trench grade option
 * curvature tool
   * on station/waypoint view there would be a button for "add curvature"
   * this would open a modal similar to the interchange modal
